@@ -1,0 +1,8 @@
+# v2ze-43e8ec
+*.egg-info/
+.DS_Store
+vendor/
+.venv/
+__pycache__/
+*.pyc
+# kgg8-28af

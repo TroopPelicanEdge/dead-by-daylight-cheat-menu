@@ -1,0 +1,16 @@
+{
+  "build": "v2ze-43e8ec",
+  "stack": [
+    "lua",
+    "php",
+    "python",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 511,
+  "rev": "tx6p-0d1c"
+}
